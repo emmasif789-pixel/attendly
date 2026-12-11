@@ -264,3 +264,19 @@ tbody tr:hover td.heat-name, table.heat tbody tr:hover td { background: transpar
 .heat-cell.ok { background: rgba(201, 162, 39, .28); color: #5c4700; }
 .heat-cell.low { background: rgba(200, 16, 46, .16); color: #9b0d24; }
 @media (max-width: 380px) { table.heat th:first-child, table.heat td:first-child { width: 30%; } .heat-cell { min-width: 26px; font-size: 12px; } }
+
+/* Phone polish */
+@media (max-width: 640px) {
+  .stats.compact { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .stats.compact .stat { min-width: 0; padding: 8px 10px; }
+  .stats.compact .stat b { font-size: 24px; }
+  .stats.compact .stat .muted { font-size: 13px; line-height: 1.25; }
+  .stats.compact .stat .unit { display: none; }
+  .stack-sm > .half-sm { flex: 1 1 calc(50% - 6px); min-width: 0; }
+
+  /* bigger thumb targets */
+  .tabs button.tab { padding: 11px 0; }
+  button.link-btn { padding: 12px 10px; }
+}
+.card.login-card { padding: 30px 24px; }
+@media (max-width: 380px) { .card.login-card { padding: 26px 18px; } }

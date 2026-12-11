@@ -130,12 +130,12 @@ export default function Students() {
 
       <div className="card">
         <h2>Sections</h2>
-        <div className="stats">
+        <div className="stats compact">
           {sections.map((s) => (
             <div className="stat" key={s.id}>
               <span className="muted">{s.name}</span>
               <b>{students.filter((x) => x.section_id === s.id).length}</b>
-              <span className="muted">students</span>
+              <span className="muted unit">students</span>
             </div>
           ))}
         </div>

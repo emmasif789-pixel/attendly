@@ -156,11 +156,11 @@ export default function History() {
       <div className="card">
         <h2>Filter attendance history</h2>
         <div className="row stack-sm" style={{ marginBottom: 10 }}>
-          <select value={sectionId} onChange={(e) => { setSectionId(e.target.value); setPage(0) }}>
+          <select className="half-sm" value={sectionId} onChange={(e) => { setSectionId(e.target.value); setPage(0) }}>
             <option value="all">All sections</option>
             {sections.map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}
           </select>
-          <select value={status} onChange={(e) => { setStatus(e.target.value); setPage(0) }}>
+          <select className="half-sm" value={status} onChange={(e) => { setStatus(e.target.value); setPage(0) }}>
             <option value="all">All statuses</option>
             <option value="present">Present only</option>
             <option value="absent">Absent only</option>
@@ -189,7 +189,7 @@ export default function History() {
         </div>
       </div>
 
-      <div className="stats" style={{ marginBottom: 18 }}>
+      <div className="stats compact" style={{ marginBottom: 18 }}>
         <div className="stat"><span className="muted">Records</span><b>{total}</b></div>
         <div className="stat"><span className="muted">Present</span><b>{present}</b></div>
         <div className="stat"><span className="muted">Absent</span><b>{absent}</b></div>

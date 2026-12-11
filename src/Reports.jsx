@@ -65,7 +65,7 @@ export default function Reports() {
     else setHistory({ student: s, rows: data })
   }
 
-  const list = (arr) => arr.length ? arr.map((s) => `${s.roll_number} – ${s.name}`).map((t) => <div key={t}>{t}</div>) : <span className="muted">None</span>
+  const list = (arr) => arr.length ? arr.map((s) => `${s.roll_number} – ${s.name}`).map((t) => <div key={t}>{t}</div>) : <div className="muted">None</div>
 
   return (
     <>
@@ -73,7 +73,7 @@ export default function Reports() {
 
       <div className="card">
         <h2>Total students per section</h2>
-        <div className="stats">
+        <div className="stats compact">
           {totals.map((t) => (
             <div className="stat" key={t.section_id}>
               <span className="muted">{t.section_name}</span>
